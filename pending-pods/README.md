@@ -13,7 +13,7 @@ One of the most common operational challenges in Kubernetes is a pod stuck in `P
 ## Repository Structure
 
 ```
-kind/
+pending-pods/
 │
 ├── cluster-config.yaml              # Kind cluster definition (multi-node setup)
 ├── deployment-node-selector.yaml    # Node Selector hands-on
